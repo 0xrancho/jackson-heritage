@@ -250,3 +250,25 @@ figcaption{font-size:16.5px;line-height:1.4;margin-top:7px;color:var(--soft)}
   .gap{margin:64px 0 32px}
 }
 @media print{.mast nav,.skip,.years{display:none}}
+
+/* ------------------------------------------------ the family tree */
+.treepage{max-width:1500px;margin:0 auto;padding:22px 16px}
+.treepage h1{font:400 clamp(44px,9vw,76px)/.95 var(--fat);margin-bottom:12px}
+.treekey{display:flex;flex-wrap:wrap;gap:8px 24px;margin:18px 0 10px;font-size:18px}
+.treekey li{display:flex;align-items:center;gap:9px}
+.treekey i{width:30px;height:20px;border:2px solid var(--ink)}
+.k-jackson{background:var(--yellow)}.k-will{background:var(--pink)}.k-brown{background:#b9d3dc}
+.treekey .k-solid,.treekey .k-dash{height:0;border:0;border-top:4px solid var(--ink)}.treekey .k-dash{border-top-style:dashed}
+.treescroll{overflow-x:auto;border:4px solid var(--ink);background:var(--paper);-webkit-overflow-scrolling:touch;margin-bottom:16px}
+.treescroll:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.treescroll svg{display:block;width:100%;min-width:1300px;height:auto}
+@media (min-width:1000px){.treescroll svg{min-width:0}.treehint{display:none}}
+.treescroll text{font-family:var(--text);fill:var(--ink)}
+.treescroll .t-primary{font-size:12.5px;font-weight:700}
+.treescroll .t-muted{font-size:11px}
+.treescroll rect{stroke:var(--ink);stroke-width:1.6;fill:var(--paper)}
+.treescroll .c-frontend{fill:var(--yellow)}.treescroll .c-backend{fill:var(--pink)}.treescroll .c-messagebus{fill:#b9d3dc}
+.treescroll path{fill:none;stroke:var(--ink);stroke-width:1.8}
+.treescroll .a-dashed{stroke-dasharray:6 5}
+.treescroll a{text-decoration:none}
+.treescroll a:hover rect,.treescroll a:focus-visible rect{stroke:var(--blue);stroke-width:4}
