@@ -1,0 +1,215 @@
+/* Jackson & Willingham. White paper, black ink, the blue and red of a ruled ledger page.
+   Type is Century Schoolbook (C059), set large: the first readers are in their late eighties. */
+@font-face { font-family: "C059"; src: url("fonts/C059-Roman.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "C059"; src: url("fonts/C059-Italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "C059"; src: url("fonts/C059-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "C059"; src: url("fonts/C059-BdIta.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+
+:root {
+  --paper: #ffffff; --ink: #14140f; --soft: #4d4d45; --rule: #c9d3e6; --rule2: #e4e9f3;
+  --blue: #1f3f7a; --red: #a8322a; --wash: #f5f7fb; --film: #111;
+  --measure: 36rem; --wide: 68rem;
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (min-width: 900px) { html { font-size: 125%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: "C059", "Century Schoolbook", "New Century Schoolbook", "Century Schoolbook L", Georgia, serif; line-height: 1.6; font-kerning: normal; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: .16em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 9; }
+.skip:focus { left: 0; }
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.15; margin: 0; }
+p { margin: 0 0 1em; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+/* ---- masthead: the red margin rule of a ledger runs under it */
+.mast { border-bottom: 2px solid var(--red); padding: .9rem 1.1rem .5rem; }
+.mast > * { max-width: var(--wide); margin-inline: auto; }
+.home { display: block; color: var(--ink); text-decoration: none; }
+.sitename { font-weight: 700; font-size: 1.15rem; letter-spacing: .01em; }
+.strap { font-style: italic; color: var(--soft); margin-left: .7rem; font-size: .9rem; }
+.mast nav { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-top: .3rem; }
+.mast nav a { font-size: .88rem; padding: .45rem 0; color: var(--ink); text-decoration: none; border-bottom: 3px solid transparent; }
+.mast nav a:hover { border-bottom-color: var(--rule); }
+.mast nav a[aria-current] { border-bottom-color: var(--blue); color: var(--blue); }
+@media (max-width: 560px) { .strap { display: block; margin: 0; } .mast nav { gap: 0 1.05rem; } .mast nav a { font-size: .84rem; } }
+
+main { padding: 0 1.1rem 4rem; }
+main > * { max-width: var(--wide); margin-inline: auto; }
+article.person, article.line, article.story, article.about, article.recordsidx, article.storiesidx { max-width: 46rem; }
+.foot { border-top: 1px solid var(--rule); padding: 1.6rem 1.1rem 2.6rem; font-size: .8rem; color: var(--soft); }
+.foot > * { max-width: var(--wide); margin: 0 auto .3em; }
+.footname { font-weight: 700; color: var(--ink); }
+
+/* ---- shared small parts */
+.lede { font-size: 1.08rem; max-width: var(--measure); }
+.hint { font-size: .84rem; color: var(--soft); font-style: italic; max-width: var(--measure); }
+.crumb { font-size: .84rem; margin: 1.6rem 0 1rem; color: var(--soft); }
+.eyebrow, .kicker, .where { font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; color: var(--red); margin: 0 0 .5rem; }
+.where { letter-spacing: .05em; color: var(--soft); }
+.more { font-size: .9rem; margin: .7rem 0 0; }
+.n, .yrs { color: var(--soft); font-size: .86em; white-space: nowrap; }
+.btn { display: inline-block; border: 1.5px solid var(--blue); color: var(--blue); padding: .5rem .95rem; text-decoration: none; font-weight: 700; font-size: .9rem; margin-right: .7rem; background: #fff; }
+.btn:hover { background: var(--blue); color: #fff; }
+.sec { font-size: 1.5rem; border-top: 2px solid var(--ink); padding-top: 1rem; margin: 3.4rem 0 .8rem; }
+
+/* ---- the grade word. Four shapes, so it never depends on colour */
+.g, .mark { font-family: inherit; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; line-height: 1; padding: .3em .55em .26em; white-space: nowrap; text-decoration: none; display: inline-block; vertical-align: .12em; border: 1.5px solid var(--ink); color: var(--ink); background: #fff; }
+.g-Proven { background: var(--ink); color: #fff; }
+.g-Likely { border-style: solid; }
+.g-Tradition { border-style: dotted; border-width: 2px; font-style: italic; }
+.g-Weak { border-style: dashed; color: var(--soft); border-color: var(--soft); }
+.g-none { border: 0; color: var(--soft); font-style: italic; text-transform: none; letter-spacing: 0; }
+a.g, a.mark { position: relative; }
+a.g::after { content: "\2009\2192"; font-weight: 400; }
+a.g:hover, a.mark:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+a.g::before { content: ""; position: absolute; inset: -.55rem -.3rem; }   /* a bigger place to tap */
+.still { cursor: default; }
+
+/* ---- the slip: a strip of handwriting cut from the page, with its reading in type */
+.slip { margin: 1.2rem 0 1.4rem; max-width: 40rem; }
+.slip > a { display: block; background: var(--film); padding: 3px; border: 1px solid var(--film); box-shadow: 0 1px 0 #fff, 0 6px 14px -8px rgba(0,0,0,.55); }
+.slip img { width: 100%; }
+.slip figcaption { font-size: .86rem; margin-top: .5rem; padding-left: .8rem; border-left: 2px solid var(--red); line-height: 1.45; }
+.reads { font-style: italic; }
+.by { color: var(--soft); }
+.slip.small { margin: .6rem 0 .9rem; }
+.slip.wide { max-width: none; }
+
+/* ---- pictures of places, and the one portrait */
+.pic { margin: 1.8rem 0; }
+.pic img { border: 1px solid var(--rule); }
+.pic figcaption { font-size: .82rem; color: var(--soft); margin-top: .5rem; line-height: 1.45; max-width: var(--measure); }
+.credit { display: block; font-size: .92em; font-style: italic; }
+.pic.k-portrait { max-width: 15rem; }
+.pic.k-notice { max-width: 22rem; }
+.ptop { margin-top: 1.4rem; }
+.ptop.two { display: grid; gap: 1.2rem 2rem; align-items: start; }
+.ptop .pic, .ptop .slip { margin: 0; }
+@media (min-width: 760px) { .ptop.two { grid-template-columns: 14rem 1fr; } .prose .pic.k-portrait, .prose .pic.k-notice { float: right; margin: .3rem 0 1rem 1.6rem; max-width: 15rem; } }
+
+/* ---- home */
+.hero { padding-top: 2.6rem; }
+.hero h1 { font-size: clamp(2.5rem, 9vw, 5rem); letter-spacing: -.015em; line-height: 1; margin-bottom: 1.3rem; }
+.amp { font-style: italic; font-weight: 400; color: var(--red); }
+.hero .lede { font-size: 1.12rem; }
+.heroslips { display: grid; gap: 1.4rem 2rem; margin-top: 2rem; align-items: start; }
+@media (min-width: 900px) { .heroslips { grid-template-columns: 1fr 1fr; } }
+.heroslips .slip { margin: 0; max-width: none; }
+.made { margin-top: 2.6rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 1.1rem 0 .4rem; }
+.made h2 { font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; color: var(--red); margin-bottom: .5rem; }
+.made ul { display: flex; flex-wrap: wrap; gap: .3rem 2.4rem; margin-bottom: .6rem; }
+.liv b { font-size: 1.1rem; }
+.livd { color: var(--soft); font-size: .86rem; font-style: italic; }
+.made .liv { display: block; } .made .livd { display: block; }
+
+/* ---- the four lines: two sides, each line a ladder on ruled paper */
+.sides { display: grid; gap: 2rem 3rem; margin-top: 1.4rem; }
+@media (min-width: 900px) { .sides { grid-template-columns: 1fr 1fr; } }
+.sidehead { font-size: 1.05rem; font-style: italic; font-weight: 400; color: var(--soft); border-bottom: 1px solid var(--ink); padding-bottom: .35rem; }
+.linecard { padding: 1.3rem 0 1.6rem; border-bottom: 1px solid var(--rule); }
+.linecard h3 { font-size: 1.45rem; margin-bottom: .2rem; }
+.linecard h3 a { color: var(--ink); text-decoration: none; }
+.linecard h3 a:hover { color: var(--blue); text-decoration: underline; }
+.ladder { margin: .7rem 0 0; border-top: 1px solid var(--rule); border-left: 2px solid var(--red); }
+.ladder li { padding: .5rem 0 .5rem .8rem; border-bottom: 1px solid var(--rule); line-height: 1.35; }
+.ladder li > a { font-weight: 700; }
+.down { display: block; font-size: .82rem; color: var(--soft); font-style: italic; margin-top: .15rem; }
+.down .g { font-style: normal; margin-left: .3rem; }
+.ladder li.liv { background: var(--wash); }
+.also { font-size: .84rem; color: var(--soft); margin: .6rem 0 0; }
+.stop { font-size: .88rem; border: 1px dashed var(--soft); padding: .55rem .8rem; margin: .9rem 0 0; color: var(--soft); max-width: var(--measure); }
+.stop span { font-weight: 700; color: var(--ink); font-style: italic; }
+.stop.big { font-size: 1rem; margin-top: 2rem; padding: 1rem 1.2rem; }
+
+/* ---- a line page */
+article.line h1, article.person h1, article.story h1, article.about h1, .recordsidx h1, .storiesidx h1, .linesidx h1 { font-size: clamp(2rem, 7vw, 3.1rem); letter-spacing: -.01em; margin-bottom: .6rem; }
+.linesidx h1, .storiesidx h1, .recordsidx h1, .about h1 { margin-top: 2.4rem; }
+.gen { margin-top: 2.6rem; border-top: 2px solid var(--ink); padding-top: .7rem; }
+.genhead { font-size: .95rem; margin-bottom: 1.2rem; }
+.genhead > span:first-child { font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; color: var(--red); margin-right: .5rem; }
+.joins { font-size: .88rem; color: var(--soft); margin: 2rem 0 -.4rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.genhead + .joins { border-top: 0; margin-top: 0; padding-top: 0; }
+.joins .rel { font-style: italic; margin-right: .3rem; }
+.why { display: block; margin-top: .25rem; font-size: .92em; }
+.entry { margin: 1rem 0 0; }
+.entry h3 { font-size: 1.6rem; }
+.entry h3 a { color: var(--ink); text-decoration-color: var(--rule); }
+.entry h3 a:hover { color: var(--blue); }
+.dates { color: var(--soft); font-size: .95rem; margin: .25rem 0 .6rem; }
+.relto { font-style: italic; }
+
+/* ---- statements, each on its own ruled line with its grade at the end */
+.facts { border-top: 1px solid var(--rule); max-width: 44rem; }
+.facts li { padding: .55rem 0 .5rem; border-bottom: 1px solid var(--rule); line-height: 1.45; }
+.facts.short li { font-size: .95rem; }
+.ft { margin-right: .35rem; }
+
+/* ---- a person page */
+article.person .tag { font-size: 1.08rem; font-style: italic; max-width: var(--measure); }
+article.person section { margin-top: 2.6rem; clear: both; }
+article.person h2, .about h2, .recordsidx h2, .sources h2 { font-size: 1.35rem; border-top: 2px solid var(--ink); padding-top: .8rem; margin: 0 0 .7rem; }
+.about h2, .recordsidx h2 { margin-top: 2.6rem; }
+.family li { padding: .55rem 0; border-bottom: 1px solid var(--rule); }
+.family { border-top: 1px solid var(--rule); }
+.family .rel { display: inline-block; min-width: 6.2rem; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+.family .endnote { color: var(--soft); font-style: italic; }
+.family .endnote .rel { font-style: normal; }
+.storylink { margin: 1.4rem 0 0; }
+.rec { border: 1px solid var(--rule); border-top: 3px solid var(--blue); padding: 1rem 1.1rem 1.1rem; margin: 1.5rem 0 0; background: #fff; scroll-margin-top: 1rem; }
+.rec:target { border-color: var(--red); border-top-color: var(--red); box-shadow: 0 0 0 4px #f6dedb; }
+.rec header { margin-bottom: .6rem; }
+.recn { font-size: .78rem; letter-spacing: .09em; text-transform: uppercase; color: var(--soft); margin-right: .5rem; }
+.rec h3 { font-size: 1.15rem; margin-top: .45rem; }
+.recdate { color: var(--soft); font-size: .9rem; margin: .15rem 0 0; }
+.claim { font-size: 1rem; }
+.recimg { display: block; background: var(--wash); border: 1px solid var(--rule); margin: .8rem 0; }
+.recimg img { margin: 0 auto; max-height: 34rem; width: auto; }
+.cropnote { font-size: .82rem; font-style: italic; color: var(--soft); border-left: 2px solid var(--red); padding-left: .7rem; }
+.transcript { background: var(--wash); border-left: 2px solid var(--blue); padding: .7rem .9rem; margin: .8rem 0; }
+.transcript h4 { font-size: .76rem; letter-spacing: .09em; text-transform: uppercase; color: var(--blue); margin-bottom: .35rem; }
+.transcript p { font-size: .9rem; margin: 0; line-height: 1.5; overflow-wrap: anywhere; }
+.cite { font-size: .8rem; color: var(--soft); margin: 0; overflow-wrap: anywhere; }
+
+/* ---- stories */
+.story .kicker { margin-top: .4rem; }
+.prose { max-width: var(--measure); font-size: 1.06rem; line-height: 1.68; margin-top: 1.6rem; }
+.prose > p:first-of-type::first-line { font-variant-caps: small-caps; letter-spacing: .03em; }
+.prose .slip, .prose .pic { clear: both; }
+.mark { font-size: .62rem; padding: .22em .45em .2em; margin-left: .25em; vertical-align: .3em; border-width: 1px; }
+.mark sup { font-size: 1em; vertical-align: 0; margin-right: .15em; }
+.mark.g-Proven { background: var(--ink); color: #fff; }
+.sources { margin-top: 3rem; clear: both; }
+.sources ol { list-style: decimal; padding-left: 1.4rem; font-size: .9rem; }
+.sources li { padding: .3rem 0; }
+.storycards { display: grid; gap: 0; margin-top: 1rem; }
+.storycard { display: grid; gap: 1rem 1.6rem; padding: 1.5rem 0; border-top: 1px solid var(--rule); align-items: start; }
+@media (min-width: 760px) { .storycard { grid-template-columns: 15rem 1fr; } }
+.cardfig { display: block; background: var(--film); padding: 3px; }
+.cardfig img { width: 100%; max-height: 14rem; object-fit: cover; object-position: top; }
+.cardfig img[src*="portrait-"] { max-height: none; aspect-ratio: 1; object-position: 50% 18%; }
+@media (max-width: 759px) { .cardfig:has(img[src*="portrait-"]) { max-width: 15rem; } }
+.storycard h3 { font-size: 1.45rem; margin-bottom: .5rem; }
+.storycard h3 a { color: var(--ink); text-decoration-color: var(--rule); }
+.storycard p { max-width: var(--measure); }
+
+/* ---- records list, about */
+.reclist li { padding: .55rem 0; border-bottom: 1px solid var(--rule); line-height: 1.4; }
+.reclist .recdate { display: inline-block; min-width: 8.5rem; margin: 0; }
+.who { display: block; font-size: .84rem; color: var(--soft); margin-top: .15rem; }
+.tally { font-size: .92rem; color: var(--soft); max-width: var(--measure); }
+.grades { margin: 1.6rem 0; border-top: 1px solid var(--rule); max-width: 42rem; }
+.grades dt { padding-top: .9rem; }
+.grades dd { margin: .4rem 0 0; padding-bottom: .9rem; border-bottom: 1px solid var(--rule); }
+.grades dt:target + dd, .grades dt:target { background: var(--wash); }
+.about p, .about li { max-width: var(--measure); }
+.stops li, .credits li { padding: .5rem 0; border-bottom: 1px solid var(--rule); font-size: .92rem; }
+.keylist { display: grid; gap: .1rem; max-width: 42rem; border-top: 1px solid var(--rule); }
+.keylist li { padding: .6rem 0; border-bottom: 1px solid var(--rule); }
+.keylist .g { min-width: 6.2rem; text-align: center; margin-right: .7rem; }
+
+@media print { .mast nav, .skip { display: none; } a.g::after { content: ""; } body { font-size: 11pt; } }
+.norec { display: block; font-size: .8rem; font-style: italic; color: var(--soft); margin-top: .2rem; }
