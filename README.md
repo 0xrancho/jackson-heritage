@@ -1,4 +1,4 @@
-# Jackson & Willingham
+# Who Was Home: Jackson & Willingham
 
 A Kinlore family history site, opened December 2026: the family of Leon Jackson and Mamie Willingham, read from the records.
 
@@ -16,7 +16,7 @@ Every claim on the site carries a grade, and the grade opens the record behind i
 - **Tradition:** the family's account, not yet found in a record.
 - **Weak:** a lead to test. Nothing is built on it.
 
-This repository holds the built site only. Do not edit these pages by hand: they are written by `publish-jackson.sh`
+This repository holds the built site only. Do not edit these pages by hand: they are written by a build script
 from the research data, and a rebuild replaces them. Working research is kept elsewhere.
 
 The prototype is at https://0xrancho.github.io/jackson-heritage/

@@ -1,5 +1,0 @@
-C059 (a Century Schoolbook) by URW++ Design & Development, from the urw-base35-fonts set.
-Copyright 2015 URW Software; 2013, 2014 (URW)++ Design & Development.
-Distributed under the GNU Affero General Public License, version 3, with the URW font exception.
-Source: https://github.com/ArtifexSoftware/urw-base35-fonts
-The files here are unmodified copies.
