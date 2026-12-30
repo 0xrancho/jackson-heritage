@@ -317,5 +317,5 @@ figcaption{font-size:16.5px;line-height:1.4;margin-top:7px;color:var(--soft)}
 @media (min-width:640px){.couple ul{grid-template-columns:1fr 1fr}.tcols{gap:0 24px}}
 @media print{.tgen>header{position:static}.tgen>header a{display:none}.tcard{break-inside:avoid}}
 
-/* written by build.py: 6 generations side by side can be read from this width up; below it the tall tree is used */
-@media (min-width:1000px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
+/* written by build.py: 7 generations side by side can be read from this width up; below it the tall tree is used */
+@media (min-width:1160px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
