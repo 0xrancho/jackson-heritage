@@ -509,5 +509,32 @@ details.know>summary:focus-visible{outline:4px solid var(--blue);outline-offset:
 .signfig img{width:100%;border:3px solid var(--ink)}.signfig{margin:8px 0 20px}
 .hero h1 em{font-size:.44em}
 
+/* the town, drawn from the 1913 map, behind the family's name */
+.p-home .hero{position:relative;isolation:isolate;overflow:hidden;padding-bottom:20px}
+.townmap{display:block;max-width:none;height:auto}
+.tm-cap,.tm-tag{font-family:var(--cap);font-weight:700}.tm-tag{letter-spacing:.06em}.tm-sign{font-family:var(--sign)}
+.mapnote{font:500 16px/1.35 var(--cap);letter-spacing:.03em;color:var(--ivory);margin:0}
+@media (max-width:999px){
+  .p-home .hero{display:flex;flex-direction:column;padding-top:0}
+  .townmap{order:-1;width:1000px;margin:-120px 0 -70px calc(50vw - 590px)}
+  .p-home .hero .in{position:relative;z-index:1;padding-top:26px}
+  .p-home .hero::before{content:"";order:-1;position:absolute;left:0;right:0;top:330px;height:115px;background:linear-gradient(rgba(138,44,28,0),var(--brick));z-index:1}
+  .p-home .hero .in{background:var(--brick);margin:0 -16px;padding:12px 16px 0}
+  .mapnote{margin-top:16px}
+}
+@media (min-width:1000px){
+  .p-home .hero{min-height:760px;padding:52px 0 0}
+  .p-home .hero .in{display:block;max-width:none;margin:0;padding:0 0 60px max(28px,calc(50vw - 590px))}
+  .p-home .hero .sign{text-align:left}.p-home .hero h1{font-size:clamp(110px,11.5vw,170px)}
+  .p-home .hero .herotext{max-width:min(40vw,540px)}
+  .townmap{position:absolute;z-index:-2;top:0;right:-110px;width:max(74vw,1180px);height:100%}
+  .p-home .hero::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,var(--brick) 30%,rgba(138,44,28,.88) 41%,rgba(138,44,28,0) 58%)}
+  .mapnote{position:absolute;right:20px;bottom:12px;max-width:none;font-size:15px;background:var(--ink);padding:4px 10px}
+}
+/* the pool hall leads the stories, under its own sign */
+.open.big .art.k-drawing{object-fit:cover;background:var(--brick)}
+@media (min-width:640px){.opens.big>.open .art.k-drawing{max-height:none;width:54%;flex:none;align-self:stretch}}
+.open.big:not(.noart) h3{font-size:clamp(38px,5vw,62px);line-height:1.02;text-shadow:3px 3px 0 var(--ink);margin:4px 0 8px}.open.big:not(.noart) .oline{font-size:clamp(21px,2.3vw,27px)}@media (min-width:640px){.open.big:not(.noart) .otext{padding:26px 26px 22px;justify-content:center}}
+
 /* written by build.py: 7 generations side by side can be read from this width up; below it the tall tree is used */
 @media (min-width:1160px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
