@@ -441,6 +441,41 @@ details.transcript p{margin-top:4px}
 /* round 3 */
 .word .w{overflow-wrap:break-word}
 @media (min-width:860px){.coldopen .word .w{font-size:clamp(34px,4.3vw,60px);line-height:1.05}}
+/* after the coordinator's notes on the 19:28 build */
+/* a story's proof: one closed line under each paragraph; the word on it is the weakest thing the paragraph leans on */
+details.know{margin-top:0;border-left-width:8px}
+details.know>summary{display:flex;align-items:center;gap:10px;cursor:pointer;padding:10px 12px;min-height:46px;font:700 17px/1.2 var(--cap);letter-spacing:.1em;text-transform:uppercase;list-style:none}
+details.know>summary::-webkit-details-marker{display:none}
+details.know>summary::after{content:"+";margin-left:auto;font:700 26px/1 var(--cap)}
+details.know[open]>summary::after{content:"\2212"}
+details.know[open]>summary{border-bottom:1.5px solid var(--ink)}
+details.know>summary:focus-visible{outline:4px solid var(--blue);outline-offset:2px}
+.tpar{margin-bottom:26px}
+/* no lone card with an empty stretch beside it: the last row of a list grows to fill the line */
+@media (min-width:640px){
+  .opens,.gallery{display:flex;flex-wrap:wrap}
+  .opens>.open{flex:1 1 280px}.opens.four>.open{flex:1 1 220px}
+  .gallery>.card{flex:1 1 250px;max-width:620px}
+  .opens.big>.open{flex:1 1 100%}
+  .walks>.walkcard:only-child,.walks>.walkcard:last-child:nth-child(odd){grid-column:1/-1}
+  .walks>.walkcard:only-child a,.walks>.walkcard:last-child:nth-child(odd) a{flex-direction:row}
+  .walks>.walkcard:only-child .art,.walks>.walkcard:last-child:nth-child(odd) .art{width:38%;aspect-ratio:auto;border-bottom:0;border-right:3px solid var(--ink);max-height:300px}
+}
+/* on a phone, lists on the home page are rows: a small picture beside the words, so a road fits in two screens */
+@media (max-width:639px){
+  .opens.rows{gap:10px}
+  .opens.rows .open a{flex-direction:row;box-shadow:3px 3px 0 var(--ink)}
+  .opens.rows .open .art{width:104px;flex:none;aspect-ratio:auto;border-bottom:0;border-right:3px solid var(--ink);padding:4px}
+  .opens.rows .open .art.type{font-size:21px;padding:6px 4px;text-shadow:1px 1px 0 var(--ink)}
+  .opens.rows .otext{padding:10px 12px 11px;gap:4px}
+  .opens.rows .open h3,.opens.rows .open h4{font-size:23px}
+  .opens.rows .oline{font-size:17.5px;line-height:1.38}
+  .opens.rows .otag{display:none}
+}
+@media (max-width:639px){.opens.rows .open .art.hand{display:none}.opens.rows .open .art.k-notice,.opens.rows .open .art.k-portrait{object-fit:contain;background:#efe9d6}}
+@media (min-width:640px){.opens:not(.big)>.open:only-child a{flex-direction:row}.opens:not(.big)>.open:only-child .art{width:36%;flex:none;aspect-ratio:auto;max-height:200px;border-bottom:0;border-right:3px solid var(--ink)}}
+/* a card alone on the last row stretches across it: its art keeps the height of the rows above */
+@media (min-width:640px){.opens:not(.big)>.open .art{max-height:190px}}
 
 /* written by build.py: 7 generations side by side can be read from this width up; below it the tall tree is used */
 @media (min-width:1160px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
