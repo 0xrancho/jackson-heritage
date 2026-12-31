@@ -603,6 +603,10 @@ nav.az a{min-width:46px;text-align:center}
 @media (min-width:1000px){.period .gallery.gallery.gallery{display:grid;grid-template-columns:repeat(3,1fr)}.period .gallery.gallery.gallery>*{grid-column:auto}}
 .k-period img{width:100%}
 @media (min-width:760px){.perband .gallery>.card,.period .gallery>.card{max-width:none}}
+.tpar+.bigpic,.tpar+.bigslip{margin:0 0 34px}
+@media (min-width:640px){.gallery.faces.faces.faces{display:grid;grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.gallery.faces.faces.faces{grid-template-columns:repeat(4,1fr)}}
+.gallery.faces .card img{aspect-ratio:4/5;object-fit:cover;object-position:left center}
 
 /* written by build.py: 7 generations side by side can be read from this width up; below it the tall tree is used */
 @media (min-width:1160px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
