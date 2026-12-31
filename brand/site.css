@@ -477,5 +477,29 @@ details.know>summary:focus-visible{outline:4px solid var(--blue);outline-offset:
 /* a card alone on the last row stretches across it: its art keeps the height of the rows above */
 @media (min-width:640px){.opens:not(.big)>.open .art{max-height:190px}}
 
+/* the family's name leads; the pool hall is one section of the page */
+.mast .work{font-size:clamp(22px,2.3vw,29px)}
+.footname{font-size:clamp(28px,4vw,40px);line-height:1.1}
+.hero h1{font-size:clamp(39px,8.4vw,116px);line-height:.98;letter-spacing:0}
+.hero h1 span,.hero h1 em{display:block;font-style:normal}
+.hero h1 em{font-size:.56em;line-height:1.15;margin-top:.12em;text-shadow:.06em .06em 0 var(--ink)}
+.hero .kick{font:700 clamp(18px,2vw,23px)/1.2 var(--cap);letter-spacing:.13em;text-transform:uppercase;margin-bottom:12px}
+.hero .lede+.lede{margin-top:12px}
+.herogo{margin:20px 0 16px;display:flex;flex-wrap:wrap;gap:10px 12px}
+.hero .made{font-size:19px}
+.heropic{background:var(--card);color:var(--ink);border:3px solid var(--ink);padding:8px 8px 12px;box-shadow:7px 7px 0 rgba(23,19,15,.55)}
+.heropic img{width:100%}
+.twosides{display:grid;grid-template-columns:1fr;gap:18px}
+.twosides li{border:3px solid var(--ink);padding:16px 18px 18px;box-shadow:5px 5px 0 var(--ink)}
+.twosides .side-willingham{background:var(--pinkl)}.twosides .side-jackson{background:var(--yellowl)}
+.twosides h3{font:400 34px/1.1 var(--sign)}
+.twosides .fams{font-weight:700;margin:6px 0 2px}
+.twosides .wh{font:600 17px/1.3 var(--cap);letter-spacing:.07em;text-transform:uppercase;margin-bottom:10px}
+.twosides .lk{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 20px}
+.twosides .lk a{padding:6px 0;font-weight:600}
+.paper .tablefig{max-width:620px;margin:10px 0 26px}.paper .tablefig figcaption{color:var(--ink);text-align:left;margin-top:12px}
+.paper .told{font:400 clamp(25px,4vw,34px)/1.22 var(--sign);margin:16px 0 12px}.paper .told .g{vertical-align:.3em}
+@media (min-width:760px){.twosides{grid-template-columns:1fr 1fr}}
+
 /* written by build.py: 7 generations side by side can be read from this width up; below it the tall tree is used */
 @media (min-width:1160px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
