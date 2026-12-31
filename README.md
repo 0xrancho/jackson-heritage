@@ -19,4 +19,4 @@ Every claim on the site carries a grade, and the grade opens the record behind i
 This repository holds the built site only. Do not edit these pages by hand: they are written by a build script
 from the research data, and a rebuild replaces them. Working research is kept elsewhere.
 
-The prototype is at https://0xrancho.github.io/jackson-heritage/
+The prototype is at https://jackson.kinlore.family/
