@@ -1,4 +1,4 @@
-/* The third design of the Jackson and Willingham family history.
+/* The third design of the Jackson family history.
    The world is downtown Grenada, Mississippi. Three things are borrowed from the town's own paper, and nothing else:
      the sign painted on a brick side wall (lettering in cream on brick red, with a dark shade), from the old postcards;
      the fire-insurance map of December 1913 (pink for brick, yellow for wood, an oval for the date, small capitals);
@@ -502,11 +502,12 @@ details.know>summary:focus-visible{outline:4px solid var(--blue);outline-offset:
 @media (min-width:760px){.twosides{grid-template-columns:1fr 1fr}}
 
 /* the family name keeps to one line; the masthead to one row on a wide screen */
-.hero h1{font-size:clamp(29px,8.4vw,100px)}.hero h1 span{white-space:nowrap}
+.hero h1{font-size:clamp(66px,15vw,150px)}.hero h1 span{white-space:nowrap}
 @media (min-width:1000px){.mast .fam{display:none}
   .onpaper .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:0 40px}.onpaper .in>*{grid-column:1/-1}
   .onpaper .in>.sechead{grid-column:1;align-content:start}.onpaper .in>.signcol{grid-column:2}}
 .signfig img{width:100%;border:3px solid var(--ink)}.signfig{margin:8px 0 20px}
+.hero h1 em{font-size:.44em}
 
 /* written by build.py: 7 generations side by side can be read from this width up; below it the tall tree is used */
 @media (min-width:1160px){.treepage .forwide{display:block}.treepage ul.forwide{display:flex}.treepage .tall,.treepage .fortall{display:none}}
